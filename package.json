@@ -1,0 +1,32 @@
+{
+  "name": "max-test",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@maxhub/max-bot-api": "^1.0.2",
+    "@supabase/supabase-js": "^2.118.0",
+    "dotenv": "^17.4.2",
+    "undici": "^7.30.0"
+  },
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DoPizza/mxbtTST.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/DoPizza/mxbtTST/issues"
+  },
+  "homepage": "https://github.com/DoPizza/mxbtTST#readme",
+  "devDependencies": {
+    "nodemon": "^3.1.14",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}

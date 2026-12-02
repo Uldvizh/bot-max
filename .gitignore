@@ -1,0 +1,10 @@
+node_modules
+-_cmd.bat
+-_code_editor.bat
+-_start_bot.bat
+examples
+.env
+Russian_Trusted_Root_CA.cer
+1tsconfig.json
+.eslintrc.json
+.vs
